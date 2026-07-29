@@ -85,7 +85,7 @@ export function TourProvider({ children }: { children: React.ReactNode }) {
         setStepIndex(stored.currentStep);
         setActive(true);
       }
-    } else {
+    } else if (process.env.NEXT_PUBLIC_DISABLE_WELCOME_MODAL !== "true") {
       setShowWelcome(true);
     }
     setReady(true);
